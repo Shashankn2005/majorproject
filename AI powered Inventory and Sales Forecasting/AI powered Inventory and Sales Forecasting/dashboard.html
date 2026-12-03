@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>AI Powered Inventory and Sales Forecasting – Smart Stock. Smarter Business.</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/dashboard.css">
+<script src="js/session.js"></script>
+<script>requireLogin();</script>
+</head>
+<body>
+<div class="app">
+<aside id="side"></aside>
+<main>
+  <div class="top">
+    <label class="search"><span>🔍</span><input id="q" placeholder="Search products, suppliers..." aria-label="Search"></label>
+    <button class="bell" id="bell" aria-label="Notifications">🔔<b id="bcount">0</b></button>
+    <div class="user"><i id="uav">AC</i><div><b id="uname">Abhishek Chouhan</b><small>Administrator</small></div></div>
+    <div class="pop" id="pop"></div>
+  </div>
+  <div id="view"></div>
+</main>
+</div>
+<div class="toast" id="toast"></div>
+
+<script src="js/dashboard.js"></script>
+</body>
+</html>
